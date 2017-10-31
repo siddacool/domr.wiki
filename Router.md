@@ -59,4 +59,5 @@ a path value of route contains a links to be added after '#' symbol. Domr **Rout
 
 #### View
 
-The value of View is executed whenever browser location hash is matched with the route path 
+The value of View is executed whenever browser location hash is matched with the route path.
+
