@@ -1,4 +1,4 @@
-## What is **Domr** ?
+
 
 Jumping the component based JS framework train...
 
