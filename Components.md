@@ -20,3 +20,60 @@ Domr provides two feature-packed components. _Yes just two._
 #### Component
 
 Not so creatively named, as you can see but it has lot to offer.
+
+after `import { Component } from '../Domr';` it can be extended(class) to form a usable component.
+
+Example
+
+```javascript
+import { Component } from '../Domr';
+
+export default class extends Component {
+  constructor(name = '') {
+    super('say-my-name');
+    this.name = name;
+  }
+
+  dom() {
+    return `
+      <div class="say-my-name">
+        <h2> <em>Your are</em> ${this.name} </h2>
+      </div>
+    `;
+  }
+}
+```
+
+#### ActiveComponent
+
+Just an upgraded version of **Component** to support Event Handlers.
+
+Example
+
+```javascript
+import { ActiveComponent } from '../Domr';
+
+export default class extends ActiveComponent {
+  constructor() {
+    super('tree-delete');
+  }
+
+  dom() {
+    return `
+      <a href="#" class="tree-delete">Delete Tree</a>
+    `;
+  }
+
+  events() {
+    const target = this.target();
+    target.addEventListener('click', (e) => {
+      e.preventDefault();
+      let parent = target.parentElement;
+      let grandParent = parent.parentElement;
+
+      grandParent.removeChild(parent);
+    });
+  }
+}
+```
+
