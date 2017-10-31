@@ -68,5 +68,5 @@ Default route to execute if location is not matched with any of the routes.
 
 ### Router Config 
 
-Router config is an optional `Router()` parameter contains different settings passed in an object to customize the behavior of **Router**. 
+Router config is an optional `Router()` parameter containing different settings passed in an object to customize the behavior of **Router**. 
 
