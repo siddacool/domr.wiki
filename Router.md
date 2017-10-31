@@ -52,3 +52,7 @@ route is an object containing two mandatory values
 
 * path
 * view
+
+#### Path
+
+a path value of route contains a links to be added after '#' symbol. Domr **Router** also supports dynamic `:parameters`.
