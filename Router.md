@@ -66,7 +66,7 @@ The value of View is executed whenever browser location hash is matched with the
 
 Default route to execute if location is not matched with any of the routes.
 
-### Router Config
+### Router Config 
 
-Router config contains different parameters to customize the behavior of **Router**. 
+Router config is an optional `Router()` parameter contains different settings passed in an object to customize the behavior of **Router**. 
 
