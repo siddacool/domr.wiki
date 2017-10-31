@@ -1,4 +1,4 @@
-Star of the show, **Router** provides effortless static routing based on hash change. with the default settings **Router** executes defined Views based on hash url, without actually reloading the page.
+Star of the show, **Router** provides effortless static routing based on hash change (without actually reloading the page).
 
 
 ### Starting the Router
