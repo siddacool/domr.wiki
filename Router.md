@@ -46,12 +46,13 @@ const router = new Router(routes, {
 router.start();
 ```
 
-### Route
+### Routes
 
-route is an object containing two mandatory values
+route is an object containing two mandatory params and an optional one.
 
 * path
 * view
+* isDefault
 
 #### Path
 
@@ -60,4 +61,12 @@ a path value of route contains a links to be added after '#' symbol. Domr **Rout
 #### View
 
 The value of View is executed whenever browser location hash is matched with the route path.
+
+### isDefault (Optional)
+
+Default route to execute if location is not matched with any of the routes.
+
+### Router Config
+
+Router config contains different parameters to customize the behavior of **Router**. 
 
