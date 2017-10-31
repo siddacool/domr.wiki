@@ -93,10 +93,16 @@ const sayMyName = new SayMyName('Walter');
 sayMyName.replaceContentOf(wrapper);
 ```
 
-#### List of all Component Methods
+#### List of all Component Add(render) Methods
 
-| Method           | Effect                            | Example  |
-| ---------------- |---------------------------------- | -------- |
-| `.render()`      | returns the content of `.dom()`   | -        |
+| Method                      | Effect                                                        |
+| --------------------------- | ------------------------------------------------------------- |
+| `.render()`                 | returns the content of `.dom()`                               |
+| `.addTo(parent)`            | appends to `Parent `                                          |
+| `.addFromStartTo(parent)`   | appends from top (prepend) to `Parent `                       |
+| `.replaceContentOf(parent)` | Replaces the content of `Parent` with current Component Dom   |
+| `.addBefore(sibling)`       | appends before `Sibling`                                      |
+| `.addAfter(sibling)`        | appends after `Sibling`                                       |
+| `.replaceWith(sibling)`     | replaces( and removes) `Sibling`                              |
 
 
