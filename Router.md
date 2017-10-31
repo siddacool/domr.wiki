@@ -70,3 +70,8 @@ Default route to execute if location is not matched with any of the routes.
 
 Router config is an optional `Router()` parameter containing different settings passed in an object to customize the behavior of **Router**. 
 
+| Config                      | Effect                                                        | Defualt
+| --------------------------- | ------------------------------------------------------------- |
+| `redirectDefault`           | Enable isDefault Route                                        | False
+| `refreshPage`               | Reload page on hash change                                    | False
+| `clearLog`                  | Clear log on hash change                                      | False
