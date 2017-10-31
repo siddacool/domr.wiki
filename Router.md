@@ -56,3 +56,7 @@ route is an object containing two mandatory values
 #### Path
 
 a path value of route contains a links to be added after '#' symbol. Domr **Router** also supports dynamic `:parameters` and `*` wildcard.
+
+#### View
+
+The value of View is executed whenever browser location hash is matched with the route path 
