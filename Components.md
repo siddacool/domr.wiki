@@ -78,3 +78,25 @@ export default class extends ActiveComponent {
 }
 ```
 
+### Adding Components to DOM
+
+a **Component** is equipped with various methods for rendering-in to the actual DOM.
+
+Lets take an example of **SayMyName** component which extends **Component** class. we are going to replace the contents of a div with id of Wrapper.
+
+```javascript
+import SayMyName from './SayMyName'; // a Domr Component
+
+const wrapper = document.getElementById('wrapper');
+const sayMyName = new SayMyName('Walter');
+
+sayMyName.replaceContentOf(wrapper);
+```
+
+#### List of all Component Methods
+
+| Method           | Effect                            | Example  |
+| ---------------- |---------------------------------- | -------- |
+| `.render()`      | returns the content of `.dom()`   | -        |
+
+
