@@ -7,6 +7,6 @@ We are presenting Domr, a Component Based JavaScript Micro-Framework equipped wi
 Currently in a development phase, Domr works properly with Babel and Webpack combo.
 
 It is formed mainly with three JS Class modules being a **Component**, an **ActiveComponent** and a **Router**. 
-Along with a set of useful tools called **utils**. _Yes that's it (for now)_
+Along with a set of useful tools called **utils**. _Yes that's it (for now)_ .
 
 
