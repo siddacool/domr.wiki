@@ -1,5 +1,5 @@
 a View is function accepting a single(optional) parameter. It performs certain actions like feeding components to dom.
-generally it replaces content of `#wrapper`.
+generally it should replace the content of `#wrapper`.
 
 Example
 ```javascript
