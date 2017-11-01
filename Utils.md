@@ -1,15 +1,18 @@
-Contains set of useful tools. well actually there is only one available function (for now).
+Contains set of useful tools. 
+It needs to be imported with ES6 import syntax, like so `import {utils} from 'domr-a';`
+
+well actually there is only one tool available within **utils**(for now).
 * hashLocation
 
 
 ### hashLocation
 
-`hashLocation()` can be use to access different parts of hash url. And can also be use to change those parts (of hash url).
+`utils.hashLocation()` can be use to access different parts of hash url. And can also be use to change those parts (of hash url).
 
 Example
 
 ```
-const loc = hashLocation();
+const loc = utils.hashLocation();
 
 conlog.log(loc.path);
 ```
