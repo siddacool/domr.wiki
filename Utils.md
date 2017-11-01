@@ -1,5 +1,5 @@
 Contains set of useful tools. 
-It needs to be imported with ES6 import syntax, like so `import {utils} from 'domr-a';`
+It needs to be imported with ES6 import syntax, like so `import {utils} from './Domr';`
 
 well actually there is only one tool available within **utils**(for now).
 * hashLocation
