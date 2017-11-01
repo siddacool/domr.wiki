@@ -26,9 +26,35 @@ lets take a url `https://siddacool.github.io/domr/#/tvshows/?search=dexter`
 | `.hash`                     | `#/tvshows/?search=dexter`                                    |
 | `.path`                     | `/tvshows/`                                                   |
 | `.search`                   | `search=dexter`                                               |
-| `.query`                    | `{serach: 'dexter'}`                                          |
+| `.query`                    | `{search: 'dexter'}`                                          |
 
 hashLocation can also be use to manipulate hash url
+
+`.set()` takes two parameters **Part** (part of link you wants to change) and **Value**
+
+example
+
+```javascript
+// Original Link
+// https://siddacool.github.io/domr/#/tvshows/
+
+const loc = utils.hashLocation();
+
+loc.set('hash', '#/browncow');
+// https://siddacool.github.io/domr/#/browncow
+
+loc.set('path', '/brownchicken/');
+// https://siddacool.github.io/domr/#/brownchicken/
+
+loc.set('search', 'search=eggs');
+// https://siddacool.github.io/domr/#/brownchicken/?search=eggs
+
+loc.set('query', {
+           search: 'eggs',
+           type: 'organic',
+          });
+// https://siddacool.github.io/domr/#/brownchicken/?search=eggs&type=organic
+```
 
 | Method                      | Effect                                                        |
 | --------------------------- | ------------------------------------------------------------- |
