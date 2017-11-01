@@ -24,7 +24,7 @@ after `import { Component } from '../Domr';` it can be extended(class) to form a
 Example
 
 ```javascript
-import { Component } from '../Domr';
+import { Component } from 'domr-a';
 
 export default class extends Component {
   constructor(name = '') {
@@ -50,7 +50,7 @@ Each **ActiveComponent** is given a random id (data-domr-id) which can be custom
 Example
 
 ```javascript
-import { ActiveComponent } from '../Domr';
+import { ActiveComponent } from 'domr-a';
 
 export default class extends ActiveComponent {
   constructor() {
