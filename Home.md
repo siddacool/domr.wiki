@@ -19,7 +19,12 @@ Domr (currently in alpha stage) can be installed from npm using `npm i domr-a` o
 
 If you are using **babel env** preset then it is necessary to exclude **transform-es2015-classes**
 
-so `presets: ['env']` will become 
+so 
+```
+`presets: ['env']` 
+```
+
+will become 
 ```
 presets: [
    ['env', { exclude: ['transform-es2015-classes'] }],
