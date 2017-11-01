@@ -15,7 +15,7 @@ Along with a set of useful tools called **utils**. _Yes that's it (for now)_ .
 Domr (currently in alpha stage) can be installed from npm using `npm i domr-a` or `yarn add domr-a`
 
 
-#### An important Webpack config
+### An important Webpack config
 
 If you are using **babel env** preset then it is necessary to exclude **transform-es2015-classes**
 
