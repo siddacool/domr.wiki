@@ -28,7 +28,7 @@ lets take a url `https://siddacool.github.io/domr/#/tvshows/?search=dexter`
 | `.search`                   | `search=dexter`                                               |
 | `.query`                    | `{search: 'dexter'}`                                          |
 
-hashLocation can also be use to manipulate hash url
+> hashLocation can also be use to manipulate hash url
 
 `.set()` takes two parameters **Part** (part of link you wants to change) and **Value**
 
