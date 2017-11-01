@@ -15,3 +15,12 @@ export default function (data) {
   sayMyName.replaceContentOf(wrapper);
 }
 ```
+
+### Data Parameter
+data is an optional parameter which houses route details (related to the view) sent by **Router**.
+
+| Config                      | Description                                                       |
+| --------------------------- | ----------------------------------------------------------------- |
+| `data.path`                 | `Path` of active route (defined in **Router**)                    |
+| `data.metadata`             | An object containing values of dynamic `:parameters` (if present) |
+| `data.query`                | An object containing values of search query (if present)          |                                
