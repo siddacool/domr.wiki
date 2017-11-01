@@ -5,9 +5,7 @@ A Component in Domr is a self contained module with methods for defining Html St
 A component can be imported with Es6 method of module imports.
 _Here you go._ 
 
-`import { Component } from '../Domr';`
-
-> location of `'../Domr'` may change
+`import { Component } from 'domr-a';`
 
 
 ### Component Types
