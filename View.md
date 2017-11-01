@@ -2,7 +2,7 @@ a View is function accepting a single(optional) parameter. It performs certain a
 generally it replaces content of `#wrapper`.
 
 Example
-```
+```javascript
 // SayMyNameView
 import SayMyName from '../containers/SayMyName';
 
