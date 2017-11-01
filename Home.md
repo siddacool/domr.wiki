@@ -10,27 +10,6 @@ It is formed mainly with three JS Class modules being a **Component**, an **Acti
 Along with a set of useful tools called **utils**. _Yes that's it (for now)_ .
 
 
-### Getting Started
-
-Domr (currently in alpha stage) can be installed from npm using `npm i domr-a` or `yarn add domr-a`
-
-
-### An important Webpack config
-
-If you are using **babel env** preset then it is necessary to exclude **transform-es2015-classes**
-
-so 
-```
-`presets: ['env']` 
-```
-
-will become 
-```
-presets: [
-   ['env', { exclude: ['transform-es2015-classes'] }],
- ]
-```
-
 ---
 
 ## Philosophy 
