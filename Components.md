@@ -19,7 +19,7 @@ Domr provides two feature-packed components. _Yes just two._
 
 Not so creatively named, as you can see but it has lot to offer.
 
-after `import { Component } from '../Domr';` it can be extended(class) to form a usable component.
+after `import { Component } from 'domr-a';` it can be extended(class) to form a usable component.
 
 Example
 
