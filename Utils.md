@@ -35,7 +35,7 @@ hashLocation can also be use to manipulate hash url
 example
 
 ```javascript
-// Original Link
+// Original URL
 // https://siddacool.github.io/domr/#/tvshows/
 
 const loc = utils.hashLocation();
@@ -56,6 +56,5 @@ loc.set('query', {
 // https://siddacool.github.io/domr/#/brownchicken/?search=eggs&type=organic
 ```
 
-| Method                      | Effect                                                        |
-| --------------------------- | ------------------------------------------------------------- |
-| `.set(part, value)`         | sets the part of link  `.set('path', '/path/')`               |
+
+Similarly `.get()` method (which takes only single argument.. duh..) can be used to get part of the hash url
