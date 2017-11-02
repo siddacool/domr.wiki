@@ -12,13 +12,13 @@ Along with a set of useful tools called **utils**. _Yes that's it (for now)_ .
 Install `domr` using `npm i --save domr-a` or `yarn add domr-a`
 
 
-## Important Webpack Setup
+### Important Webpack Setup
 
 * domr doesn't work properly with jsUglify so we are recommending to install `babel-minify-webpack-plugin` for minification
 
 * If you are using babel-env preset, then it is required to exclude `transform-es2015-classes` plugin
 
-```
+```javascript
 presets: ['env']
 
 // will become
