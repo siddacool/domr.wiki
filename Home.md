@@ -9,6 +9,7 @@ Currently in a development phase, Domr works properly with Babel and Webpack com
 It is formed mainly with three JS Class modules being a **Component**, an **ActiveComponent** and a **Router**. 
 Along with a set of useful tools called **utils**. _Yes that's it (for now)_ .
 
+Install `domr` using `npm i --save domr-a` or `yarn add domr-a`
 
 ---
 
@@ -27,6 +28,10 @@ A Component is feature-packed Domr class containing HTML structure and Event Han
 
 ### Router
 Static JavaScript hash router which executes views based on matched url.
+
+--- 
+
+
 
 
 
