@@ -47,6 +47,8 @@ export default class extends Component {
 Just an upgraded version of **Component** to support Event Handlers.
 Each **ActiveComponent** is given a random id (data-domr-id) which can be customized by supplying a parameter in `super()`. Event handlers can be added inside `events()` using a method called `this.target()`, which identifies the current component using data-domr-id.
 
+import it using `import { Component } from 'domr-a';`
+
 Example
 
 ```javascript
