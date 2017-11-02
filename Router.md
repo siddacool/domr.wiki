@@ -5,7 +5,7 @@ Star of the show, **Router** provides effortless static routing based on hash ch
 
 first step as always is to import **Router** using ES6 module import syntax.
 
-`import { Router } from './Domr';`
+`import { Router } from 'domr-a';`
 
 `const router = new Router()`
 
