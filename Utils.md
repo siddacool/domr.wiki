@@ -7,7 +7,7 @@ well actually there is only one tool available within **utils**(for now).
 
 ### hashLocation
 
-`utils.hashLocation()` can be use to access different parts of hash url. And can also be use to change those parts (of hash url).
+`utils.hashLocation()` can be used to access different parts of hash url. And can also be used to change the parts (of hash url).
 
 Example
 
